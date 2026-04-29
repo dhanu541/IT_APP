@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+frontend/android/.gradle/
+frontend/android/app/build/
+frontend/android/build/
+
+# Logs
+*.log
+backend/*.log
+frontend/*.log
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime / temp files
+*.tmp
+*.temp
+db-output.txt

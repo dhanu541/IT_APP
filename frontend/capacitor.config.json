@@ -1,0 +1,11 @@
+{
+  "appId": "com.itapp.venuemanagement",
+  "appName": "IT Venue Booking",
+  "webDir": "dist",
+  "server": {
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
